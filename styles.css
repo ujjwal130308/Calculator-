@@ -1,0 +1,40 @@
+:root{
+  --bg:#0f1724;
+  --panel:#0b1220;
+  --accent:#1f2937;
+  --button:#111827;
+  --text:#e6eef8;
+  --muted:#9aa6bf;
+  --accent-2:#2563eb;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;color:var(--text);background:linear-gradient(180deg,#071228 0%, #0b1220 100%) fixed;}
+
+.container{max-width:420px;margin:32px auto;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 6px 30px rgba(2,6,23,0.6);}
+
+.brand{font-weight:700;font-size:20px;color:var(--muted);text-align:left;padding:4px 8px 12px 8px}
+
+.calc{background:var(--panel);border-radius:10px;padding:12px}
+
+.display{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));color:var(--text);font-size:28px;padding:14px;border-radius:8px;text-align:right;min-height:56px;display:flex;align-items:center;justify-content:flex-end;padding-right:16px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+
+.buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.btn{background:var(--button);border:1px solid rgba(255,255,255,0.03);color:var(--text);padding:14px;border-radius:8px;font-size:18px;cursor:pointer;box-shadow:inset 0 -2px 0 rgba(0,0,0,0.2)}
+.btn:active{transform:translateY(1px)}
+.wide{grid-column:span 2}
+.equals{background:linear-gradient(180deg,var(--accent-2),#1549d9);color:white;border:none}
+
+.hidden-area{margin-top:16px;padding:12px;background:rgba(255,255,255,0.02);border-radius:10px;display:none}
+.hidden-area[aria-hidden="false"]{display:block}
+
+.hidden-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.hidden-header h2{margin:0;font-size:16px;color:var(--muted)}
+.lock-btn{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:6px 10px;border-radius:8px;cursor:pointer}
+
+.apps-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.app-tile{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--text);background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03)}
+.app-tile img{width:64px;height:64px;border-radius:12px;margin-bottom:8px;object-fit:cover}
+.app-tile span{font-size:13px;color:var(--muted)}
+
+.note{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
